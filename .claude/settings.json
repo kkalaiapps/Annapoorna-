@@ -11,10 +11,17 @@
         "source": "github",
         "repo": "blader/humanizer"
       }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
     }
   },
   "enabledPlugins": {
     "unslop@heydamir": true,
-    "humanizer@humanizer": true
+    "humanizer@humanizer": true,
+    "ponytail@ponytail": true
   }
 }
